@@ -1,0 +1,10 @@
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary files
+*.tmp
+~$*.xlsx
